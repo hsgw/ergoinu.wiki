@@ -15,4 +15,4 @@ PCBや付属している電子部品、アクリル部品の欠品や欠損は�
 米粒程度の大きさの部品(ダイオード 2.5mm*1.4mm程度の大きさ)を多数はんだづけする必要があります。   
 なるべく簡単に実装できるようにしていますが、ピンセットや適切なはんだごて、ルーペなどが必要です。
 
-![sw&diode](wiki/hsgw/ergoinu/images/sw&diode.JPG)
+![sw&diode](https://github.com/hsgw/ergoinu/wiki/images/sw&diode.fw.png)
